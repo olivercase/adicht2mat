@@ -1,0 +1,6 @@
+*.mat
+*.adicht
+*.partial
+*.notes.txt
+pydeps/
+__pycache__/
